@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>ToneWise</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>ToneWise</h1>
+    <p class="subtitle">Understand tone. Reply calmly.</p>
+
+    <label for="messageInput">Paste a message or email:</label>
+    <textarea id="messageInput" placeholder="Paste the message here..."></textarea>
+
+    <label for="goalSelect">What do you want to do?</label>
+    <select id="goalSelect">
+      <option value="understand">Understand what this means</option>
+      <option value="reply">Draft a safe reply</option>
+      <option value="polite">Make my reply more polite</option>
+      <option value="clarify">Ask for clarification</option>
+      <option value="say_no">Say no politely</option>
+    </select>
+
+    <button id="analyseBtn">Analyse</button>
+
+    <section id="result" class="result hidden"></section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
