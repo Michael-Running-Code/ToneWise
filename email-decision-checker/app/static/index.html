@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Email Decision Checker</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <main class="card page-card">
+      <header class="hero">
+        <div>
+          <h1>Email Decision Checker</h1>
+          <p class="tagline">Understand the email before you reply.</p>
+        </div>
+      </header>
+
+      <section class="form-section">
+        <label for="emailContent">Email content</label>
+        <textarea id="emailContent" placeholder="Paste the email text here"></textarea>
+
+        <label for="draftReply">Optional draft reply</label>
+        <textarea id="draftReply" placeholder="Paste your draft reply here"></textarea>
+
+        <label for="analysisMode">Analysis mode</label>
+        <select id="analysisMode">
+          <option value="basic">Basic</option>
+          <option value="full">Full</option>
+          <option value="reply_check">Reply check</option>
+        </select>
+
+        <button id="analyzeButton" type="button">Analyze email</button>
+        <p id="statusMessage" class="status-message"></p>
+      </section>
+
+      <section id="resultsSection" class="results hidden">
+        <div class="results-grid">
+          <article class="result-card" id="senderObjectiveCard">
+            <h2>Sender objective</h2>
+            <p id="senderObjective"></p>
+          </article>
+          <article class="result-card" id="nextStepCard">
+            <h2>Your next step</h2>
+            <p id="nextStep"></p>
+          </article>
+          <article class="result-card" id="urgencyCard">
+            <h2>Urgency</h2>
+            <p id="urgencyLevel"></p>
+            <p id="urgencyReason"></p>
+          </article>
+          <article class="result-card" id="consequencesCard">
+            <h2>Consequences</h2>
+            <ul id="consequencesList"></ul>
+          </article>
+          <article class="result-card" id="peopleAffectedCard">
+            <h2>People affected</h2>
+            <ul id="peopleAffectedList"></ul>
+          </article>
+          <article class="result-card" id="relationshipImpactCard">
+            <h2>Relationship impact</h2>
+            <p id="relationshipImpactRisk"></p>
+            <p id="relationshipImpactExplanation"></p>
+          </article>
+          <article class="result-card" id="suggestedReplyCard">
+            <h2>Suggested reply</h2>
+            <p id="suggestedReply"></p>
+          </article>
+          <article class="result-card hidden" id="replyCheckCard">
+            <h2>Reply check</h2>
+            <p><strong>Tone risk:</strong> <span id="replyToneRisk"></span></p>
+            <p><strong>Missing information:</strong> <span id="replyMissingInformation"></span></p>
+            <p><strong>Improved reply:</strong> <span id="replyImproved"></span></p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToneWise</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+</head>
+<body class="taskpane-body">
+  <main class="taskpane-shell">
+    <header class="taskpane-header">
+      <h1>ToneWise</h1>
+      <p>Understand the email before you reply.</p>
+    </header>
+
+    <section class="taskpane-actions">
+      <button id="analyzeCurrentEmailButton" type="button">Analyze current Outlook email</button>
+      <button id="copySuggestedReplyButton" class="secondary-button hidden" type="button">Copy suggested reply</button>
+      <p id="taskpaneStatus" class="status-message" role="status"></p>
+    </section>
+
+    <section id="taskpaneResults" class="results hidden">
+      <div class="taskpane-results-grid">
+        <article class="result-card">
+          <h2>Sender Objective</h2>
+          <p id="tpSenderObjective"></p>
+        </article>
+        <article class="result-card">
+          <h2>Your Next Step</h2>
+          <p id="tpNextStep"></p>
+        </article>
+        <article class="result-card">
+          <h2>Urgency</h2>
+          <p id="tpUrgencyLevel"></p>
+          <p id="tpUrgencyReason"></p>
+        </article>
+        <article class="result-card">
+          <h2>Consequences</h2>
+          <ul id="tpConsequencesList"></ul>
+        </article>
+        <article class="result-card">
+          <h2>People Affected</h2>
+          <ul id="tpPeopleAffectedList"></ul>
+        </article>
+        <article class="result-card">
+          <h2>Relationship Impact</h2>
+          <p id="tpRelationshipImpactRisk"></p>
+          <p id="tpRelationshipImpactExplanation"></p>
+        </article>
+        <article class="result-card">
+          <h2>Suggested Reply</h2>
+          <p id="tpSuggestedReply"></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/taskpane.js"></script>
+</body>
+</html>
